@@ -1,8 +1,8 @@
-# AI Mock Interview
+ AI Mock Interview
 
 An AI-powered mock interview platform that helps users practice technical and behavioral interviews through an interactive interface. Users can generate interview questions, answer them, and receive AI-driven feedback to improve their performance.
 
-##  Features
+  Features
 
 - User Authentication
 - AI-generated interview questions
@@ -13,24 +13,24 @@ An AI-powered mock interview platform that helps users practice technical and be
 - Responsive UI
 - Secure backend APIs
 
-##  Tech Stack
+  Tech Stack
 
-### Frontend
+ Frontend
 - React.js
 - Tailwind CSS
 - JavaScript
 
-### Backend
+ Backend
 - Node.js
 - Express.js
 
-### Database
+ Database
 - MongoDB
 
-### AI
+ AI
 - Google Gemini API (or OpenAI API, whichever your project uses)
 
-##  Project Structure
+  Project Structure
 
 ```
 AI-mock-interview/
@@ -54,7 +54,7 @@ AI-mock-interview/
 
 
 
-##  Future Improvements
+  Future Improvements
 
 - Voice-based interviews
 - Resume analysis
@@ -63,17 +63,17 @@ AI-mock-interview/
 - Performance analytics
 - Multiple AI models
 
-##  Contributing
+  Contributing
 
 Contributions are welcome! Feel free to fork the repository and submit a pull request.
 
-##  License
+  License
 
 This project is licensed under the MIT License.
 
-##  Author
+  Author
 
-**Vidhi Pandey**
+Vidhi Pandey
 
 GitHub: https://github.com/Vidhi289
-LinkedIn: *(Add your LinkedIn profile here)*
+
